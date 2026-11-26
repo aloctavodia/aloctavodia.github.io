@@ -1,122 +1,215 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Osvaldo Martin's personal site</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Publications · Osvaldo Martin</title>
     <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="stylesheet" href="css/all.css" >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
     <link rel="stylesheet" href="css/academicons.min.css"/>
   </head>
 
-<body>
+  <body>
+    <div class="wrapper">
+      <nav class="topnav">
+        <a href="index.html">Home</a>
+        <a class="active" href="pubs.html">Publications</a>
+        <a href="books.html">Books</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="CV_en_OAM.pdf">CV</a>
+      </nav>
 
-
-
- <div class="topnav">
-  <a href="index.html">Home</a>
-  <a class="active" href="pubs.html">Publications</a>
-  <a href="books.html">Books</a>
-  <a href="CV_en_OAM.pdf">CV</a>
-</div> 
-
-
-
-
- <div class="row">
-  <div class="column_s"></div>
-  <div class="column_c">
-        <br>
-        <br>
-
-        <p class="name">Selected Publications<br/><br/></p>
-        For a full list of publications you can check <a href="https://scholar.google.com/citations?user=WUvDNnkAAAAJ">Google Scholar</a>.
-        <br>
-        <br>
-
-        <p>
-          <a class="pub-links" href="https://joss.theoj.org/papers/10.21105/joss.09889">ArviZ: a modular and flexible library for exploratory analysis of Bayesian models</a><br/><br/>
-          When working with Bayesian models, a range of related tasks must be addressed beyond
-          inference itself. These include diagnosing the quality of Markov chain Monte Carlo (MCMC)
-          samples, model criticism, model comparison, etc. We collectively refer to these activities as
-          exploratory analysis of Bayesian models.
-          In this work, we present a redesigned version of ArviZ, a Python package for exploratory analysis
-          of Bayesian models (EABM). The redesign emphasizes greater user control and modularity.
-          This redesign delivers a more flexible and efficient toolkit for exploratory analysis of Bayesian
-          models. With its renewed focus on modularity and usability, ArviZ is well-positioned to remain
-          an essential tool for Bayesian modelers in both research and applied settings 
-          </p>
-      
-
-        <p>
-          <a class="pub-links" href=" https://doi.org/10.54337/jovi.v1i1.11478">Recommendations for visual predictive checks in Bayesian workflow</a><br/><br/>
-          A key step in the Bayesian workflow for model building is the graphical assessment of model predictions, whether these are drawn from the prior or
-          posterior predictive distribution. The goal of these assessments is to identify whether the model is a reasonable (and ideally accurate) representation
-          of the domain knowledge and/or observed data. There are many commonly used visual predictive checks which can be misleading if their implicit assumptions
-          do not match the reality. Thus, there is a need for more guidance for selecting, interpreting, and diagnosing appropriate visualizations. As a visual
-          predictive check itself can be viewed as a model fit to data, assessing when this model fails to represent the data is important for drawing well-informed
-          conclusions. We present recommendations and diagnostic tools to mitigate ad-hoc decision-making in visual predictive checks. These contributions aim to
-          improve the robustness and interpretability of Bayesian model criticism practices. We offer recommendations for appropriate visual predictive checks for
-          observations that are: continuous, discrete, or a mixture of the two. We also discuss diagnostics to aid in the selection of visual methods. Specifically,
-          in the detection of an incorrect assumption of continuously-distributed data: identifying when data is likely to be discrete or contain discrete components,
-          detecting and estimating possible bounds in data, and a diagnostic of the goodness-of-fit to data for density plots made through kernel density estimates. 
-          </p>
-      
-        <p>
-
-
-        <p>
-          <a class="pub-links" href="https://peerj.com/articles/cs-1516/">PyMC: a modern, and comprehensive probabilistic programming framework in Python</a><br/><br/>
-          PyMC is a probabilistic programming library for Python that provides tools for
-          constructing and ﬁtting Bayesian models. It offers an intuitive, readable syntax that is
-          close to the natural syntax statisticians use to describe models. PyMC leverages the
-          symbolic computation library PyTensor, allowing it to be compiled into a variety of
-          computational backends, such as C, JAX, and Numba, which in turn offer access to
-          different computational architectures including CPU, GPU, and TPU. Being a
-          general modeling framework, PyMC supports a variety of models including
-          generalized hierarchical linear regression and classiﬁcation, time series, ordinary
-          differential equations (ODEs), and non-parametric models such as Gaussian
-          processes (GPs). We demonstrate PyMC’s versatility and ease of use with examples
-          spanning a range of common statistical models. Additionally, we discuss the positive
-          role of PyMC in the development of the open-source ecosystem for probabilistic
-          programming.
-          </p>
-      
-        <p>
-          <a class="pub-links" href="https://joss.theoj.org/papers/10.21105/joss.05499">PreliZ: A tool-box for prior elicitation</a><br/><br/>
-          In a Bayesian modeling workflow, a prior distribution can be chosen in different ways as long as it captures the uncertainty about model parameters prior to observing any data. Particularly, prior elicitation refers to the process of transforming the knowledge of a particular domain into well-defined probability distributions. Here we introduce PreliZ, a Python package aimed at helping practitioners choose prior distributions. 
-          </p>
-        
-
-        <p>
-          <a class="pub-links" href="https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Prior-Knowledge-Elicitation-The-Past-Present-and-Future/10.1214/23-BA1381.full"> Prior knowledge elicitation: The past, present, and future</a><br/><br/>
- Specification of the prior distribution for a Bayesian model is a central part of the Bayesian workflow for data analysis, but it is often difficult even for statistical experts. Prior elicitation transforms domain knowledge of various kinds into well-defined prior distributions, and offers a solution to the prior specification problem, in principle. In practice, however, we are still fairly far from having usable prior elicitation tools that could significantly influence the way we build probabilistic models in academia and industry. We analyze the state of the art by identifying a range of key aspects of prior knowledge elicitation. The existing prior elicitation literature is reviewed and categorized in these terms. This allows recognizing under-studied directions in prior elicitation research, finally leading to a proposal of several new avenues to improve prior elicitation methodology.
-          </p>
-
-        <p>
-          <a class="pub-links" href="https://www.jstatsoft.org/article/view/v103i15"> Bambi: A simple interface for fitting Bayesian linear models in Python</a><br/><br/>
- Bambi (BAyesian Model Building Interface) is an open source Python package that is built on top of the PyMC probabilistic programming framework and the ArviZ package for exploratory analysis of Bayesian models. Bambi makes it easy to specify complex generalized linear hierarchical models using a formula notation similar to those found in the popular R packages lme4, nlme, rstanarm and brms.
-          </p>
-
-         <p>
-         <a class="pub-links" href="https://link.springer.com/article/10.1007/s11104-022-05329-0"> A call for changing data analysis practices: from philosophy and comprehensive reporting to modeling approaches and back</a><br/><br/>
-
-Many applied disciplines have recognized problems related to the practice of data analysis within their own communities. Some of them have even declared the existence of a statistical crisis that has raised doubts about findings that were once considered well established. In biological sciences, the recognition of misuse or poor reporting of statistics has only begun to be noticed, and is still far behind other disciplines where reforms are currently being explored. These problems are at least partially related to an unclear understanding of the purpose of the statistical tools or the correct interpretation of statistics themselves (e.g. p-values, confidence intervals, Bayes factors). We consider the ways in which data analysis is taught, performed, and presented in journals to be the main issues. A successful statistical analysis requires both statistical skills and also the ability and willingness to put the statistical results in the context of a particular problem. Here we list some of the issues we think require urgent attention, provide some evidence for misuse and poor reporting practices in the plant-soil sciences, and conclude by offering feasible solutions to both frequentists and Bayesian data analysis paradigms. We do not advocate for one of these paradigms over the other; instead we provide recommendations for the appropriate use of each to answer scientific questions. We also hope this opinion paper gives plant-soil researchers an entry point into the statistical literature to facilitate self-teaching and to properly apply, report, and draw inferences from either the classic frequentist or Bayesian statistical methods
-         </p>
-
-         <p>
-          <a class="pub-links" href="https://arxiv.org/abs/2206.03619"> Bayesian additive regression trees for probabilistic programming</a><br/><br/>
- 
-Bayesian additive regression trees (BART) is a non-parametric method to approximate functions. It is a black-box method based on the sum of many trees where priors are used to regularize inference, mainly by restricting trees' learning capacity so that no individual tree is able to explain the data, but rather the sum of trees. We discuss BART in the context of probabilistic programming languages (PPLs), specifically we introduce a BART implementation extending PyMC, a Python library for probabilistic programming. We present a few examples of models that can be built using this probabilistic programming-oriented version of BART, discuss recommendations for sample diagnostics and selection of model hyperparameters, and finally we close with limitations of the current approach and future extensions. 
+      <main class="page">
+        <h1 class="page-title"> Selected Publications</h1>
+        <p class="page-intro">
+          For the complete list, see
+          <a href="https://scholar.google.com/citations?user=WUvDNnkAAAAJ">Google Scholar</a>.
         </p>
 
-  <br>
-  <br>
-  <br>
-  </div>
-  <div class="column_s"></div>
+        <div class="pub-list">
+          <article class="pub-card">
+            <h2>ArviZ: a modular and flexible library for exploratory analysis of Bayesian models</h2>
+            <p class="pub-venue">Journal of Open Source Software</p>
+            <details class="pub-abstract">
+              <summary>Abstract</summary>
+              <p>
+                When working with Bayesian models, a range of related tasks must be addressed
+                beyond inference itself. These include diagnosing the quality of Markov chain
+                Monte Carlo (MCMC) samples, model criticism, model comparison, etc. We
+                collectively refer to these activities as exploratory analysis of Bayesian
+                models. In this work, we present a redesigned version of ArviZ, a Python package
+                for exploratory analysis of Bayesian models (EABM). The redesign emphasizes
+                greater user control and modularity. This redesign delivers a more flexible and
+                efficient toolkit for exploratory analysis of Bayesian models. With its renewed
+                focus on modularity and usability, ArviZ is well-positioned to remain an
+                essential tool for Bayesian modelers in both research and applied settings.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <a href="https://joss.theoj.org/papers/10.21105/joss.09889">
+                <i class="fas fa-file-lines"></i> Paper
+              </a>
+            </div>
+          </article>
 
+          <article class="pub-card">
+            <h2>Recommendations for visual predictive checks in Bayesian workflow</h2>
+            <p class="pub-venue">Journal of Visualization and Interaction</p>
+            <details class="pub-abstract">
+              <summary>Abstract</summary>
+              <p>
+                A key step in the Bayesian workflow for model building is the graphical
+                assessment of model predictions, whether these are drawn from the prior or
+                posterior predictive distribution. The goal of these assessments is to identify
+                whether the model is a reasonable (and ideally accurate) representation of the
+                domain knowledge and/or observed data. There are many commonly used visual
+                predictive checks which can be misleading if their implicit assumptions do not
+                match the reality. Thus, there is a need for more guidance for selecting,
+                interpreting, and diagnosing appropriate visualizations. As a visual predictive
+                check itself can be viewed as a model fit to data, assessing when this model
+                fails to represent the data is important for drawing well-informed conclusions.
+                We present recommendations and diagnostic tools to mitigate ad-hoc
+                decision-making in visual predictive checks. These contributions aim to improve
+                the robustness and interpretability of Bayesian model criticism practices. We
+                offer recommendations for appropriate visual predictive checks for observations
+                that are: continuous, discrete, or a mixture of the two. We also discuss
+                diagnostics to aid in the selection of visual methods. Specifically, in the
+                detection of an incorrect assumption of continuously-distributed data:
+                identifying when data is likely to be discrete or contain discrete components,
+                detecting and estimating possible bounds in data, and a diagnostic of the
+                goodness-of-fit to data for density plots made through kernel density estimates.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <a href="https://doi.org/10.54337/jovi.v1i1.11478">
+                <i class="fas fa-file-lines"></i> Paper
+              </a>
+            </div>
+          </article>
 
+          <article class="pub-card">
+            <h2>PyMC: a modern, and comprehensive probabilistic programming framework in Python</h2>
+            <p class="pub-venue">PeerJ Computer Science</p>
+            <details class="pub-abstract">
+              <summary>Abstract</summary>
+              <p>
+                PyMC is a probabilistic programming library for Python that provides tools for
+                constructing and fitting Bayesian models. It offers an intuitive, readable
+                syntax that is close to the natural syntax statisticians use to describe models.
+                PyMC leverages the symbolic computation library PyTensor, allowing it to be
+                compiled into a variety of computational backends, such as C, JAX, and Numba,
+                which in turn offer access to different computational architectures including
+                CPU, GPU, and TPU. Being a general modeling framework, PyMC supports a variety
+                of models including generalized hierarchical linear regression and
+                classification, time series, ordinary differential equations (ODEs), and
+                non-parametric models such as Gaussian processes (GPs). We demonstrate PyMC's
+                versatility and ease of use with examples spanning a range of common statistical
+                models. Additionally, we discuss the positive role of PyMC in the development of
+                the open-source ecosystem for probabilistic programming.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <a href="https://peerj.com/articles/cs-1516/">
+                <i class="fas fa-file-lines"></i> Paper
+              </a>
+            </div>
+          </article>
 
+          <article class="pub-card">
+            <h2>PreliZ: A tool-box for prior elicitation</h2>
+            <p class="pub-venue">Journal of Open Source Software</p>
+            <details class="pub-abstract">
+              <summary>Abstract</summary>
+              <p>
+                In a Bayesian modeling workflow, a prior distribution can be chosen in different
+                ways as long as it captures the uncertainty about model parameters prior to
+                observing any data. Particularly, prior elicitation refers to the process of
+                transforming the knowledge of a particular domain into well-defined probability
+                distributions. Here we introduce PreliZ, a Python package aimed at helping
+                practitioners choose prior distributions.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <a href="https://joss.theoj.org/papers/10.21105/joss.05499">
+                <i class="fas fa-file-lines"></i> Paper
+              </a>
+            </div>
+          </article>
 
+          <article class="pub-card">
+            <h2>Prior knowledge elicitation: The past, present, and future</h2>
+            <p class="pub-venue">Bayesian Analysis</p>
+            <details class="pub-abstract">
+              <summary>Abstract</summary>
+              <p>
+                Specification of the prior distribution for a Bayesian model is a central part
+                of the Bayesian workflow for data analysis, but it is often difficult even for
+                statistical experts. Prior elicitation transforms domain knowledge of various
+                kinds into well-defined prior distributions, and offers a solution to the prior
+                specification problem, in principle. In practice, however, we are still fairly
+                far from having usable prior elicitation tools that could significantly
+                influence the way we build probabilistic models in academia and industry. We
+                analyze the state of the art by identifying a range of key aspects of prior
+                knowledge elicitation. The existing prior elicitation literature is reviewed and
+                categorized in these terms. This allows recognizing under-studied directions in
+                prior elicitation research, finally leading to a proposal of several new avenues
+                to improve prior elicitation methodology.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <a href="https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Prior-Knowledge-Elicitation-The-Past-Present-and-Future/10.1214/23-BA1381.full">
+                <i class="fas fa-file-lines"></i> Paper
+              </a>
+            </div>
+          </article>
 
-</body>
+          <article class="pub-card">
+            <h2>Bambi: A simple interface for fitting Bayesian linear models in Python</h2>
+            <p class="pub-venue">Journal of Statistical Software</p>
+            <details class="pub-abstract">
+              <summary>Abstract</summary>
+              <p>
+                Bambi (BAyesian Model Building Interface) is an open source Python package that
+                is built on top of the PyMC probabilistic programming framework and the ArviZ
+                package for exploratory analysis of Bayesian models. Bambi makes it easy to
+                specify complex generalized linear hierarchical models using a formula notation
+                similar to those found in the popular R packages lme4, nlme, rstanarm and brms.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <a href="https://www.jstatsoft.org/article/view/v103i15">
+                <i class="fas fa-file-lines"></i> Paper
+              </a>
+            </div>
+          </article>
+
+          <article class="pub-card">
+            <h2>Bayesian additive regression trees for probabilistic programming</h2>
+            <p class="pub-venue">arXiv preprint</p>
+            <details class="pub-abstract">
+              <summary>Abstract</summary>
+              <p>
+                Bayesian additive regression trees (BART) is a non-parametric method to
+                approximate functions. It is a black-box method based on the sum of many trees
+                where priors are used to regularize inference, mainly by restricting trees'
+                learning capacity so that no individual tree is able to explain the data, but
+                rather the sum of trees. We discuss BART in the context of probabilistic
+                programming languages (PPLs), specifically we introduce a BART implementation
+                extending PyMC, a Python library for probabilistic programming. We present a few
+                examples of models that can be built using this probabilistic
+                programming-oriented version of BART, discuss recommendations for sample
+                diagnostics and selection of model hyperparameters, and finally we close with
+                limitations of the current approach and future extensions.
+              </p>
+            </details>
+            <div class="pub-actions">
+              <a href="https://arxiv.org/abs/2206.03619">
+                <i class="fas fa-file-lines"></i> Preprint
+              </a>
+            </div>
+          </article>
+        </div>
+      </main>
+    </div>
+  </body>
 </html>

@@ -1,34 +1,52 @@
-.profile-picture {
-  border-radius: 50%;
+* {
+  box-sizing: border-box;
 }
 
-html, body {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100%;
-  margin: 0px;
-  padding: 0px;
-  font-family: sans-serif;
-  background-color: #F5F5F5;
+html {
+  scroll-behavior: smooth;
 }
 
+body {
+  margin: 0;
+  padding-top: 56px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #2b2b2b;
+  background-color: #f5f5f5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #36acc6;
+}
+
+/* ---------- Navigation ---------- */
 
 .topnav {
   position: fixed;
   top: 0;
-  width: 100%;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
   background-color: #404040;
-  overflow: hidden;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .topnav a {
-  float: left;
   color: #f2f2f2;
   text-align: center;
-  padding: 14px 16px;
+  padding: 16px 18px;
   text-decoration: none;
   font-size: 17px;
+  white-space: nowrap;
 }
 
 .topnav a:hover {
@@ -40,201 +58,394 @@ html, body {
   font-weight: bold;
 }
 
+/* ---------- Layout ---------- */
+
 .wrapper {
-  margin: 0px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
+
+.home .wrapper {
+  min-height: calc(100vh - 56px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .row1 {
-  background-color: #F5F5F5;
-  width: 100%;
   display: flex;
   flex-wrap: wrap;
-  flex-direction: row;
+  gap: 40px;
+  align-items: flex-start;
 }
-
 
 .left {
-  margin: 5px;
-  width: 50%;
+  flex: 1 1 280px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  flex-basis: 100%;
-  flex: 1;
   align-items: center;
-  justify-content: center;
+  text-align: center;
 }
-
-
-.right_pubs {
-  margin: 5px;
-  width: 50%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  flex-basis: 100%;
-  flex: 1;
-  margin-top: 550px;
-  line-height: 1.4;
-  padding-right : 5%;
-}
-
 
 .right_home {
-  margin: 5px;
-  width: 50%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  flex-basis: 100%;
-  flex: 1;
-  margin-top: 100px;
-  line-height: 1.4;
-  padding-right : 5%;
+  flex: 2 1 440px;
+  min-width: 0;
+  line-height: 1.6;
+}
+
+.right {
+  flex: 2 1 440px;
+  min-width: 0;
 }
 
 .center {
-  margin: -300px;
-  justify-content: center;
+  text-align: center;
 }
 
+/* ---------- Home / profile ---------- */
 
-.img_book {
-    width: 35%;
-    float: left;
-    padding-left : 15%;
-  }
-.p_book {
-    float: left;
-   line-height: 1.5;
-  }
-  
-.book-links{
-  text-decoration: none;
-  color:  #36acc6;
-  font-size: 20px;
-  font-weight: bold;
-  padding-left : 35%;
+.profile-picture {
+  width: 200px;
+  max-width: 60vw;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
 }
-
-
-article {
-  display: grid;
-  grid-template-rows: 500px 0px;
-  grid-template-columns: 200px 1fr;
-  align-items: center;
-  gap: 20rem;
-}
-
-@media screen and  (max-width: 1000px) {
-    article {
-      display: block;
-      font-size: 70%;
-    }
-    .center {
-      margin: -700px;
-    }
-    .img_book {
-        margin-left: auto;
-        margin-right: auto;
-      }
-    .p_book {
-      text-align: justify;
-      width: 80%;
-      margin-bottom: 35px;
-      }
-  }
-
 
 .name {
- text-align: center;
- margin-bottom: 1px;
- margin-top: 50px;
- font-size:25px;
- font-weight: bold;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin: 18px 0 4px;
 }
 
 .subtitle {
- color: #909090;
- text-align: center;
- margin-bottom: 5px;
- margin-top: 10px;
- }
-
-.center {
- font-size: 18px;
- margin-top: 10px;
- margin-right: 60px;
- margin-left: 60px;
+  color: #909090;
+  text-align: center;
+  font-weight: 500;
+  margin: 0 0 10px;
 }
 
 .workplace-link {
- color:  #f66d7f;
- text-decoration: none;
- text-align: center;
- margin-bottom: 5px;
- margin-top: 0px;
- font-weight: bolder;
- }
+  color: #f66d7f;
+  text-decoration: none;
+  font-weight: bold;
+}
 
-.social-links, .skill-icons{
+.workplace-link:hover {
+  text-decoration: underline;
+}
+
+.social-links {
   list-style: none;
-  padding-left: 0px;
-  font-size: 32px;
-  line-height: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  font-size: 28px;
+  line-height: 1;
 }
 
 .social-links li {
   display: inline-block;
-  margin-right: 8px;
 }
 
 .social-links a {
+  display: inline-block;
+  padding: 6px;
+  color: #36acc6;
   text-decoration: none;
-  padding: 4px;
-  color:  #36acc6;
+  transition: transform 0.15s ease;
 }
 
-.social-links li:hover {
-  transform: scale(1.5);
+.social-links a:hover {
+  transform: scale(1.2);
+}
+
+.skill-icons {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin: 28px 0 0;
+  padding: 0;
 }
 
 .skill-icons li {
-  display: inline-block;
-  margin-right: 50px;
-  margin-bottom: 0px;
-  margin-top: 10px;
-  color:  #404040;
-  text-align:center;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #404040;
 }
 
-.text-skills{
-  list-style: none;
-  line-height: 0;
-  color:  #000000;
-  font-size: 15px;
-}
-
-.pub-links{
-  text-decoration: none;
-  color:  #f66d7f;
+.skill-icons i {
   font-size: 20px;
-  font-weight: bold;
+  color: #36acc6;
 }
 
+.text-skills {
+  margin: 0;
+  font-size: 15px;
+  color: #000;
+}
+
+/* ---------- Books ---------- */
+
+.page-title {
+  text-align: center;
+  font-size: 2rem;
+  margin: 8px 0 36px;
+}
+
+.books {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.book {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+
+.book-cover {
+  flex: 0 0 180px;
+  display: flex;
+  justify-content: center;
+}
+
+.book-cover img {
+  max-height: 240px;
+  width: auto;
+  object-fit: contain;
+}
+
+.book-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-info h2 {
+  margin: 0 0 10px;
+  font-size: 1.3rem;
+}
+
+.book-info p {
+  margin: 0 0 12px;
+}
+
+.book-link {
+  color: #36acc6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.book-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Publications / teaching / research ---------- */
+
+.row {
+  display: flex;
+  justify-content: center;
+}
 
 .column_s {
-  float: left;
-  width: 20%;
+  flex: 0 0 5%;
 }
 
 .column_c {
-  float: left;
-  width: 60%;
+  flex: 0 1 900px;
+  max-width: 100%;
 }
 
-/* Clear floats after the columns */
-.row {
-    height: 90%;
-    display: flex;
+.pub-links {
+  color: #f66d7f;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.pub-links:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Publication cards ---------- */
+
+.page-intro {
+  max-width: 700px;
+  margin: 0 auto 36px;
+  text-align: center;
+  color: #555;
+}
+
+.pub-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.pub-card,
+.course-card {
+  padding: 24px 28px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+
+.pub-card h2,
+.course-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.pub-venue {
+  margin: 0 0 14px;
+  color: #777;
+  font-size: 0.95rem;
+}
+
+.pub-abstract {
+  margin: 0;
+}
+
+.pub-abstract summary {
+  color: #36acc6;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pub-abstract summary:hover {
+  text-decoration: underline;
+}
+
+.pub-abstract p {
+  margin: 12px 0 0;
+  color: #444;
+  font-size: 0.97rem;
+}
+
+.pub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pub-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: #eef7f9;
+  color: #2b8fa5;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pub-actions a:hover {
+  background-color: #d9eef3;
+}
+
+/* ---------- Teaching ---------- */
+
+.teaching-section {
+  max-width: 860px;
+  margin: 0 auto 40px;
+}
+
+.teaching-section:last-child {
+  margin-bottom: 0;
+}
+
+.section-title {
+  margin: 0 0 16px;
+  font-size: 1.4rem;
+}
+
+.teaching-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ---------- Mobile ---------- */
+
+@media screen and (max-width: 700px) {
+  .wrapper {
+    padding: 16px 16px 48px;
+  }
+
+  .topnav {
+    justify-content: flex-start;
+  }
+
+  .topnav a {
+    padding: 14px 14px;
+    font-size: 16px;
+  }
+
+  .row1 {
+    gap: 24px;
+  }
+
+  .left,
+  .right,
+  .right_home {
+    flex-basis: 100%;
+  }
+
+  .book {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 20px 16px;
+  }
+
+  .book-cover {
+    flex: none;
+  }
+
+  .book-cover img {
+    max-height: 200px;
+  }
+
+  .pub-card,
+  .course-card {
+    padding: 20px 18px;
+  }
+
+  .pub-card h2,
+  .course-card h3 {
+    font-size: 1.05rem;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+  }
+
+  .page-title {
+    font-size: 1.6rem;
+    margin-bottom: 24px;
+  }
+
+  .column_s {
+    display: none;
+  }
 }

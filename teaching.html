@@ -1,60 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Osvaldo Martin's personal site</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Teaching · Osvaldo Martin</title>
     <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="stylesheet" href="css/all.css" >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.css">
     <link rel="stylesheet" href="css/academicons.min.css"/>
   </head>
 
-<body>
+  <body>
+    <div class="wrapper">
+      <nav class="topnav">
+        <a href="index.html">Home</a>
+        <a href="pubs.html">Publications</a>
+        <a href="books.html">Books</a>
+        <a class="active" href="teaching.html">Teaching</a>
+        <a href="CV_en_OAM.pdf">CV</a>
+      </nav>
 
-<div class="wrapper">
+      <main class="page">
+        <h1 class="page-title">Teaching</h1>
 
- <div class="topnav">
-  <a href="index.html">Home</a>
-  <a href="pubs.html">Publications</a>
-  <a class="active" href="teaching.html">Teaching</a>
-  <a href="CV_oam.pdf">CV</a>
-</div> 
+        <section class="teaching-section">
+          <h2 class="section-title">Current teaching</h2>
 
-  <div class="row1">
-    <div class="left">
-        <p class="name">Teaching Materials</p>
-        <div class="center">
-            <p>I am not formally a professor (i.e. I do not get pay for teaching), but I enjoy teaching. I have experience teaching undergrads and grad students, mostly at Universidad Nacional de San Luis. I have given tutorials and workshops to audiences with diverse academic backgrounds.</p> 
-            <p>On the right you will find links to some of the material I use to teach and/or code ported to Python from other programming languages.</p>
-        </div>
-      </ul>
+          <article class="course-card">
+            <h3>Bayesian Data Analysis (CS-E5710)</h3>
+            <p class="pub-venue">Aalto University</p>
+            <p>
+              I teach Bayesian Data Analysis (CS-E5710) at Aalto University, a course
+              developed by Aki Vehtari. The course materials are available at
+              <a href="https://avehtari.github.io/BDA_course_Aalto">avehtari.github.io/BDA_course_Aalto</a>.
+            </p>
+            <p>
+              The course follows the book <em>Bayesian Data Analysis</em> (3rd ed.),
+              updated with modern methods and tools. It has a practical and computational
+              emphasis, covering Bayesian inference from single-parameter models to
+              hierarchical models, MCMC and probabilistic programming, sampling
+              diagnostics, model checking and comparison, and decision analysis, all
+              within the framework of the Bayesian workflow.
+            </p>
+            <div class="pub-actions">
+              <a href="https://avehtari.github.io/BDA_course_Aalto">
+                <i class="fas fa-book-open"></i> Course materials
+              </a>
+            </div>
+          </article>
+        </section>
 
+        <section class="teaching-section">
+          <h2 class="section-title">Previous teaching</h2>
+
+          <div class="teaching-list">
+            <article class="course-card">
+              <h3>Teaching Assistant, Bayesian Data Analysis</h3>
+              <p class="pub-venue">Aalto University · 2021 &amp; 2025</p>
+              <p>
+                Before this, I was a teaching assistant for the same course at Aalto
+                University in 2021 and 2025.
+              </p>
+            </article>
+
+            <article class="course-card">
+              <h3>Bayesian statistics, advanced statistical methods, and data science</h3>
+              <p class="pub-venue">
+                National University of San Luis &amp; National University of San Martín · Argentina
+              </p>
+              <p>
+                I have also taught courses on Bayesian statistics, advanced statistical
+                methods, and data science at two universities in Argentina: the National
+                University of San Luis and the National University of San Martín. A full
+                list is available in my <a href="CV_en_OAM.pdf">CV</a>.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
     </div>
-    
-    <div class="right">
-         <p>
-         <a class="pub-links" href="https://github.com/pymc-devs/resources"> PyMC3 Resources</a><br/><br/>
-         I have contributed to port code from "Statistical Rethinking" by Richard McElreath to PyMC3/Python. Now we are working on the second edition.
-         I am also working on porting "Bayesian Statistical Methods" by Brian J. Reich and Sujit K. Ghosh.
-         </p>
-
-         </p>
-
-         <p>
-         <a class="pub-links" href="https://github.com/aloctavodia/Modelado_Bayesiano"> Modelado Bayesiano (Spanish)</a><br/><br/>
-         Work in progress. I am rewriting the material I use to teach Bayesian courses.
-         </p>
-
-         <p>
-         <a class="pub-links" href="https://github.com/arviz-devs/Exploratory-Analysis-of-Bayesian-Models"> Exploratory Analysis of Bayesian Models</a><br/><br/>
-         Work in progress in collaboration with the ArviZ-team. We want to write a simple to use guide related to exploratory analysis of Bayesian models. We are aiming at a balance between theory and practice.
-         </p>
-
-    </div>
-  </div>
-
-    </div>
-  </div>
-
-</div>
-
-</body>
+  </body>
 </html>
